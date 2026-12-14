@@ -31,3 +31,9 @@ https://r-spatial.github.io/spdep/
 https://r-graph-gallery.com/
 https://r-charts.com/
 posit.co
+
+
+
+statmethods.net
+https://www.statology.org/r-guides/
+stats.oarc.ucla.edu/r
